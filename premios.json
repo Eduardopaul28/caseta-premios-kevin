@@ -27,7 +27,8 @@
       "Peluche del techo de dentro de la caseta",
       "Pistola Airsoft",
       "Micrófono",
-      "Serpiente negra"
+      "Serpiente negra",
+      "Lámpara led"
     ]
   },
   {
@@ -59,7 +60,9 @@
   },
   {
     "puntos": 6,
-    "premios": []
+    "premios": [
+      "Exprimidor"
+    ]
   },
   {
     "puntos": 7,
@@ -71,7 +74,8 @@
   {
     "puntos": 8,
     "premios": [
-      "Funko pop mediano"
+      "Funko pop mediano",
+      "Estación de carga bambú"
     ]
   },
   {
